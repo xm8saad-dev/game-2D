@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #0a0a23;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+  outline: none;
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+}
+
+#score {
+  font-size: 22px;
+}
+
+#gameOver {
+  display: none;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  text-align: center;
+}
+
+#gameOver span {
+  font-size: 18px;
+  color: #38bdf8;
+  cursor: pointer;
+}
